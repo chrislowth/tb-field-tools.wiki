@@ -1,2 +1,6 @@
+<html>
+<body>
 Just a simple page
 <h1>Header</h1>
+</body>
+</html>
